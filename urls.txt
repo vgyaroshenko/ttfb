@@ -1,0 +1,6 @@
+https://stage.gost.myapp.com.ua/
+https://stage.gost.myapp.com.ua/category/budivelni-materiali
+https://stage.gost.myapp.com.ua/category/obladnannia-ta-instrument
+https://stage.gost.myapp.com.ua/discounts/page-1
+https://stage.gost.myapp.com.ua/categories/testova-pidkategoriia-1
+https://stage.gost.myapp.com.ua/search?name=FasadStandard
